@@ -7,7 +7,6 @@ int main()
 	SetConsoleCP(1251);
 	SetConsoleOutputCP(1251);
 	std::ifstream fin("array.txt");
-	std::string arr;
 	int number;
 	if (fin.is_open())
 	{
@@ -27,7 +26,7 @@ int main()
 	}
 	else
 	{
-		std::cout << "Íå óäàëîñü îòêðûòü ôàéë!";
+		std::cout << "ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ñ‚ÐºÑ€Ñ‹Ñ‚ÑŒ Ñ„Ð°Ð¹Ð»!";
 		return 0;
 	}
 	std::cout << std::endl;
